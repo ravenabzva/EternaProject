@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{090F2993-A4A4-4344-87ED-1ECD79D62F9C}|Eterna\\Eterna.csproj|c:\\users\\ikinci novbe\\desktop\\eterna mvc\\eterna\\eterna\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{090F2993-A4A4-4344-87ED-1ECD79D62F9C}|Eterna\\Eterna.csproj|solutionrelative:eterna\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090F2993-A4A4-4344-87ED-1ECD79D62F9C}|Eterna\\Eterna.csproj|c:\\users\\ikinci novbe\\desktop\\eterna mvc\\eterna\\eterna\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090F2993-A4A4-4344-87ED-1ECD79D62F9C}|Eterna\\Eterna.csproj|solutionrelative:eterna\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090F2993-A4A4-4344-87ED-1ECD79D62F9C}|Eterna\\Eterna.csproj|c:\\users\\ikinci novbe\\desktop\\eterna mvc\\eterna\\eterna\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{090F2993-A4A4-4344-87ED-1ECD79D62F9C}|Eterna\\Eterna.csproj|solutionrelative:eterna\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Migrations\\20260504080618_Createtables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Eterna\\Migrations\\20260504080618_Createtables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090F2993-A4A4-4344-87ED-1ECD79D62F9C}|Eterna\\Eterna.csproj|c:\\users\\ikinci novbe\\desktop\\eterna mvc\\eterna\\eterna\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090F2993-A4A4-4344-87ED-1ECD79D62F9C}|Eterna\\Eterna.csproj|solutionrelative:eterna\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Migrations\\20260504080520_Createtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Eterna\\Migrations\\20260504080520_Createtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{090F2993-A4A4-4344-87ED-1ECD79D62F9C}|Eterna\\Eterna.csproj|c:\\users\\ikinci novbe\\desktop\\eterna mvc\\eterna\\eterna\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{090F2993-A4A4-4344-87ED-1ECD79D62F9C}|Eterna\\Eterna.csproj|solutionrelative:eterna\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Eterna\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Eterna\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:47:17.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Eterna\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Eterna\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T08:40:36.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Eterna\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Eterna\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T07:46:43.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260504080618_Createtables.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Migrations\\20260504080618_Createtables.cs",
+              "RelativeDocumentMoniker": "Eterna\\Migrations\\20260504080618_Createtables.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Migrations\\20260504080618_Createtables.cs",
+              "RelativeToolTip": "Eterna\\Migrations\\20260504080618_Createtables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:06:19.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Program.cs",
+              "RelativeDocumentMoniker": "Eterna\\Program.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Program.cs",
+              "RelativeToolTip": "Eterna\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwA8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T07:32:32.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260504080520_Createtable.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Migrations\\20260504080520_Createtable.cs",
+              "RelativeDocumentMoniker": "Eterna\\Migrations\\20260504080520_Createtable.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Migrations\\20260504080520_Createtable.cs",
+              "RelativeToolTip": "Eterna\\Migrations\\20260504080520_Createtable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:05:20.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Eterna\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Ikinci Novbe\\Desktop\\Eterna MVC\\Eterna\\Eterna\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "Eterna\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T07:21:45.637Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
